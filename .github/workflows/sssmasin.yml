@@ -1,4 +1,4 @@
-name: AAAA_Test_Win 20 (Externalized)
+name: AAAA_Test_Win 22 (Externalized)
 
 on:
   workflow_dispatch:
@@ -9,7 +9,7 @@ env:
 
 jobs:
   deployment:
-    runs-on: windows-2020
+    runs-on: windows-2022
     timeout-minutes: 800
     steps:
       - name: Checkout repository
